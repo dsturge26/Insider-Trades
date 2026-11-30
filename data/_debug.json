@@ -1,18 +1,18 @@
 {
- "generated": "2026-11-30T10:17:43Z",
+ "generated": "2026-11-30T23:31:54Z",
  "key_present": true,
  "attempts": [
   {
    "chamber": "Senate",
    "endpoint": "https://financialmodelingprep.com/stable/senate-latest",
    "last_status": "HTTP 402 Premium Query Parameter: 'Special Parameters : The values for 'page' can only be 0 based on your current subscription. P",
-   "rows": 3
+   "rows": 6
   },
   {
    "chamber": "House",
    "endpoint": "https://financialmodelingprep.com/stable/house-latest",
    "last_status": "HTTP 402 Premium Query Parameter: 'Special Parameters : The values for 'page' can only be 0 based on your current subscription. P",
-   "rows": 25
+   "rows": 24
   }
  ],
  "note": "OK: wrote 1500 live trades."
