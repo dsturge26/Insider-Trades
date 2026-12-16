@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-16T11:09:34Z",
+ "last_updated": "2026-12-16T20:17:10Z",
  "note": "Trump-linked / 'Trump trade' tickers to watch. Prices are refreshed by the GitHub Action from Yahoo Finance (intraday quote + trend, no key; Stooq is a fallback). Stocks are ~15-min delayed, crypto is real-time.",
  "tickers": [
   {
@@ -8,14 +8,6 @@
    "why": "Trump is majority owner. The purest 'Trump sentiment' stock \u2014 moves on his political/legal/business news.",
    "stooq": "djt.us",
    "prices": [
-    {
-     "date": "2026-09-21",
-     "close": 9.12
-    },
-    {
-     "date": "2026-09-22",
-     "close": 9.38
-    },
     {
      "date": "2026-09-23",
      "close": 9.06
@@ -247,12 +239,20 @@
     {
      "date": "2026-12-14",
      "close": 3.05
+    },
+    {
+     "date": "2026-12-15",
+     "close": 2.93
+    },
+    {
+     "date": "2026-12-16",
+     "close": 2.96
     }
    ],
-   "last": 2.93,
-   "prev_close": 8.58,
-   "day_pct": -65.85,
-   "as_of": "2026-12-15T21:00:01Z"
+   "last": 2.96,
+   "prev_close": 8.55,
+   "day_pct": -65.38,
+   "as_of": "2026-12-16T20:17:05Z"
   },
   {
    "ticker": "SPY",
@@ -260,14 +260,6 @@
    "why": "Broad market. Trump policy/tariff posts move the whole index \u2014 the cleanest way to play a 'great time to buy' signal.",
    "stooq": "spy.us",
    "prices": [
-    {
-     "date": "2026-09-21",
-     "close": 773.5
-    },
-    {
-     "date": "2026-09-22",
-     "close": 773.38
-    },
     {
      "date": "2026-09-23",
      "close": 767.81
@@ -499,12 +491,20 @@
     {
      "date": "2026-12-14",
      "close": 697.43
+    },
+    {
+     "date": "2026-12-15",
+     "close": 688.57
+    },
+    {
+     "date": "2026-12-16",
+     "close": 698.05
     }
    ],
-   "last": 688.57,
-   "prev_close": 757.39,
-   "day_pct": -9.09,
-   "as_of": "2026-12-15T21:00:00Z"
+   "last": 698.05,
+   "prev_close": 754.05,
+   "day_pct": -7.43,
+   "as_of": "2026-12-16T20:17:09Z"
   },
   {
    "ticker": "QQQ",
@@ -512,14 +512,6 @@
    "why": "Tech-heavy index; amplifies the same macro/tariff swings as SPY.",
    "stooq": "qqq.us",
    "prices": [
-    {
-     "date": "2026-09-21",
-     "close": 741.47
-    },
-    {
-     "date": "2026-09-22",
-     "close": 747.46
-    },
     {
      "date": "2026-09-23",
      "close": 741.21
@@ -751,12 +743,20 @@
     {
      "date": "2026-12-14",
      "close": 631.8
+    },
+    {
+     "date": "2026-12-15",
+     "close": 626.53
+    },
+    {
+     "date": "2026-12-16",
+     "close": 641.14
     }
    ],
-   "last": 626.53,
-   "prev_close": 704.54,
-   "day_pct": -11.07,
-   "as_of": "2026-12-15T21:00:01Z"
+   "last": 641.14,
+   "prev_close": 704.72,
+   "day_pct": -9.02,
+   "as_of": "2026-12-16T20:17:07Z"
   },
   {
    "ticker": "PLTR",
@@ -764,14 +764,6 @@
    "why": "Frequent congressional buy and a 'government contracts / Trump era' favorite.",
    "stooq": "pltr.us",
    "prices": [
-    {
-     "date": "2026-09-21",
-     "close": 183.09
-    },
-    {
-     "date": "2026-09-22",
-     "close": 184.99
-    },
     {
      "date": "2026-09-23",
      "close": 191.79
@@ -1003,12 +995,20 @@
     {
      "date": "2026-12-14",
      "close": 175.89
+    },
+    {
+     "date": "2026-12-15",
+     "close": 177.96
+    },
+    {
+     "date": "2026-12-16",
+     "close": 183.57
     }
    ],
-   "last": 177.96,
-   "prev_close": 172.56,
-   "day_pct": 3.13,
-   "as_of": "2026-12-15T21:00:01Z"
+   "last": 183.57,
+   "prev_close": 174.34,
+   "day_pct": 5.29,
+   "as_of": "2026-12-16T20:17:07Z"
   },
   {
    "ticker": "XAR",
@@ -1016,14 +1016,6 @@
    "why": "Defense names rally on conflict/spending headlines tied to administration policy.",
    "stooq": "xar.us",
    "prices": [
-    {
-     "date": "2026-09-21",
-     "close": 243.55
-    },
-    {
-     "date": "2026-09-22",
-     "close": 241.51
-    },
     {
      "date": "2026-09-23",
      "close": 239.37
@@ -1255,12 +1247,20 @@
     {
      "date": "2026-12-14",
      "close": 231.18
+    },
+    {
+     "date": "2026-12-15",
+     "close": 226.98
+    },
+    {
+     "date": "2026-12-16",
+     "close": 225.22
     }
    ],
-   "last": 226.98,
-   "prev_close": 241.53,
-   "day_pct": -6.02,
-   "as_of": "2026-12-15T21:00:00Z"
+   "last": 225.22,
+   "prev_close": 242.29,
+   "day_pct": -7.05,
+   "as_of": "2026-12-16T20:13:42Z"
   }
  ]
 }
