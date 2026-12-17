@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-17T07:47:02Z",
+ "last_updated": "2026-12-17T14:53:43Z",
  "note": "Trump-linked / 'Trump trade' tickers to watch. Prices are refreshed by the GitHub Action from Yahoo Finance (intraday quote + trend, no key; Stooq is a fallback). Stocks are ~15-min delayed, crypto is real-time.",
  "tickers": [
   {
@@ -8,10 +8,6 @@
    "why": "Trump is majority owner. The purest 'Trump sentiment' stock \u2014 moves on his political/legal/business news.",
    "stooq": "djt.us",
    "prices": [
-    {
-     "date": "2026-09-23",
-     "close": 9.06
-    },
     {
      "date": "2026-09-24",
      "close": 9.1
@@ -247,12 +243,16 @@
     {
      "date": "2026-12-16",
      "close": 3.04
+    },
+    {
+     "date": "2026-12-17",
+     "close": 3.16
     }
    ],
-   "last": 3.04,
-   "prev_close": 8.55,
-   "day_pct": -64.44,
-   "as_of": "2026-12-16T21:00:01Z"
+   "last": 3.17,
+   "prev_close": 8.68,
+   "day_pct": -63.48,
+   "as_of": "2026-12-17T14:53:38Z"
   },
   {
    "ticker": "SPY",
@@ -260,10 +260,6 @@
    "why": "Broad market. Trump policy/tariff posts move the whole index \u2014 the cleanest way to play a 'great time to buy' signal.",
    "stooq": "spy.us",
    "prices": [
-    {
-     "date": "2026-09-23",
-     "close": 767.81
-    },
     {
      "date": "2026-09-24",
      "close": 767.18
@@ -499,12 +495,16 @@
     {
      "date": "2026-12-16",
      "close": 696.15
+    },
+    {
+     "date": "2026-12-17",
+     "close": 709.71
     }
    ],
-   "last": 696.15,
-   "prev_close": 754.05,
-   "day_pct": -7.68,
-   "as_of": "2026-12-16T21:00:00Z"
+   "last": 709.71,
+   "prev_close": 762.6,
+   "day_pct": -6.94,
+   "as_of": "2026-12-17T14:53:42Z"
   },
   {
    "ticker": "QQQ",
@@ -512,10 +512,6 @@
    "why": "Tech-heavy index; amplifies the same macro/tariff swings as SPY.",
    "stooq": "qqq.us",
    "prices": [
-    {
-     "date": "2026-09-23",
-     "close": 741.21
-    },
     {
      "date": "2026-09-24",
      "close": 741.1
@@ -751,12 +747,16 @@
     {
      "date": "2026-12-16",
      "close": 638.94
+    },
+    {
+     "date": "2026-12-17",
+     "close": 656.36
     }
    ],
-   "last": 638.94,
-   "prev_close": 704.72,
-   "day_pct": -9.33,
-   "as_of": "2026-12-16T21:00:00Z"
+   "last": 656.37,
+   "prev_close": 716.92,
+   "day_pct": -8.45,
+   "as_of": "2026-12-17T14:53:42Z"
   },
   {
    "ticker": "PLTR",
@@ -764,10 +764,6 @@
    "why": "Frequent congressional buy and a 'government contracts / Trump era' favorite.",
    "stooq": "pltr.us",
    "prices": [
-    {
-     "date": "2026-09-23",
-     "close": 191.79
-    },
     {
      "date": "2026-09-24",
      "close": 192.59
@@ -1003,12 +999,16 @@
     {
      "date": "2026-12-16",
      "close": 182.96
+    },
+    {
+     "date": "2026-12-17",
+     "close": 189.57
     }
    ],
-   "last": 182.96,
-   "prev_close": 174.34,
-   "day_pct": 4.94,
-   "as_of": "2026-12-16T21:00:01Z"
+   "last": 189.57,
+   "prev_close": 176.24,
+   "day_pct": 7.56,
+   "as_of": "2026-12-17T14:53:42Z"
   },
   {
    "ticker": "XAR",
@@ -1016,10 +1016,6 @@
    "why": "Defense names rally on conflict/spending headlines tied to administration policy.",
    "stooq": "xar.us",
    "prices": [
-    {
-     "date": "2026-09-23",
-     "close": 239.37
-    },
     {
      "date": "2026-09-24",
      "close": 239.46
@@ -1255,12 +1251,16 @@
     {
      "date": "2026-12-16",
      "close": 224.31
+    },
+    {
+     "date": "2026-12-17",
+     "close": 227.31
     }
    ],
-   "last": 224.31,
-   "prev_close": 242.29,
-   "day_pct": -7.42,
-   "as_of": "2026-12-16T21:00:00Z"
+   "last": 227.31,
+   "prev_close": 241.32,
+   "day_pct": -5.81,
+   "as_of": "2026-12-17T14:53:42Z"
   }
  ]
 }
